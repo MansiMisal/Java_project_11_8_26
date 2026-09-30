@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <!-- Responsive design -->
+  <meta
+          name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+  <title>PowerWise - Electricity Analyzer</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     NAVIGATION BAR
+     ========================================================= -->
+
+<header class="navbar">
+
+  <div class="logo">
+    ⚡ PowerWise
+  </div>
+
+  <nav>
+
+    <button onclick="showSection('home')">
+      Home
+    </button>
+
+    <button onclick="showSection('login')">
+      Login
+    </button>
+
+    <button onclick="showSection('register')">
+      Register
+    </button>
+
+    <button onclick="showSection('dashboard')">
+      Dashboard
+    </button>
+
+    <button onclick="showSection('meter')">
+      Meter
+    </button>
+
+    <button onclick="showSection('appliance')">
+      Appliance
+    </button>
+
+    <button onclick="showSection('consumption')">
+      Consumption
+    </button>
+
+    <button onclick="showSection('billing')">
+      Billing
+    </button>
+
+    <button onclick="showSection('alerts')">
+      Alerts
+    </button>
+
+    <button onclick="showSection('suggestions')">
+      Suggestions
+    </button>
+
+  </nav>
+
+</header>
+
+
+<!-- =========================================================
+     MAIN CONTENT
+     ========================================================= -->
+
+<main>
+
+
+  <!-- =========================================================
+       HOME SECTION
+       ========================================================= -->
+
+  <section
+          id="home"
+          class="page-section active">
+
+    <div class="hero">
+
+      <h1>
+        Welcome to PowerWise
+      </h1>
+
+      <p>
+        Smart Electricity Consumption Analyzer
+      </p>
+
+      <p class="hero-text">
+        Monitor your electricity usage,
+        manage appliances, check bills
+        and get energy-saving suggestions.
+      </p>
+
+      <button
+              class="primary-btn"
+              onclick="showSection('login')">
+
+        Get Started
+
+      </button>
+
+    </div>
+
+
+    <div class="cards">
+
+      <div class="card">
+
+        <h3>
+          ⚡ Electricity Monitoring
+        </h3>
+
+        <p>
+          Track your electricity consumption
+          using meter readings.
+        </p>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>
+          🔌 Appliance Tracking
+        </h3>
+
+        <p>
+          Manage appliances and estimate
+          their electricity usage.
+        </p>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>
+          💰 Bill Management
+        </h3>
+
+        <p>
+          Store and manage electricity
+          billing information.
+        </p>
+
+      </div>
+
+
+      <div class="card">
+
+        <h3>
+          🌱 Energy Suggestions
+        </h3>
+
+        <p>
+          Get useful suggestions for
+          reducing electricity consumption.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       LOGIN SECTION
+       ========================================================= -->
+
+  <section
+          id="login"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Login
+      </h2>
+
+      <p class="form-description">
+        Login to access your PowerWise dashboard.
+      </p>
+
+      <form id="loginForm">
+
+        <label for="loginEmail">
+          Email
+        </label>
+
+        <input
+                type="email"
+                id="loginEmail"
+                placeholder="Enter your email"
+                required>
+
+
+        <label for="loginPassword">
+          Password
+        </label>
+
+        <input
+                type="password"
+                id="loginPassword"
+                placeholder="Enter your password"
+                required>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Login
+
+        </button>
+
+      </form>
+
+
+      <p>
+
+        Don't have an account?
+
+        <button
+                class="link-btn"
+                onclick="showSection('register')">
+
+          Register
+
+        </button>
+
+      </p>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       REGISTER SECTION
+       ========================================================= -->
+
+  <section
+          id="register"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Create Account
+      </h2>
+
+      <p class="form-description">
+        Register a new PowerWise user account.
+      </p>
+
+
+      <form id="registerForm">
+
+        <label for="userName">
+          User Name
+        </label>
+
+        <input
+                type="text"
+                id="userName"
+                placeholder="Enter your name"
+                required>
+
+
+        <label for="registerEmail">
+          Email
+        </label>
+
+        <input
+                type="email"
+                id="registerEmail"
+                placeholder="Enter your email"
+                required>
+
+
+        <label for="registerPassword">
+          Password
+        </label>
+
+        <input
+                type="password"
+                id="registerPassword"
+                placeholder="Enter your password"
+                required>
+
+
+        <label for="phone">
+          Phone
+        </label>
+
+        <input
+                type="tel"
+                id="phone"
+                placeholder="Enter your phone number"
+                required>
+
+
+        <label for="address">
+          Address
+        </label>
+
+        <textarea
+                id="address"
+                placeholder="Enter your address"
+                required></textarea>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Register
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+     DASHBOARD SECTION
+     ========================================================= -->
+
+  <section
+          id="dashboard"
+          class="page-section">
+
+    <div class="section-header">
+
+      <h2>
+        Dashboard
+      </h2>
+
+      <!-- Logged-in user name -->
+      <p id="dashboardWelcome">
+        Welcome to PowerWise
+      </p>
+
+    </div>
+
+
+    <div class="dashboard-grid">
+
+
+      <!-- Current Usage -->
+
+      <div class="dashboard-card">
+
+        <h3>
+          ⚡ Current Usage
+        </h3>
+
+        <p id="dashboardUsage">
+          -- kWh
+        </p>
+
+      </div>
+
+
+      <!-- Appliances -->
+
+      <div class="dashboard-card">
+
+        <h3>
+          🔌 Appliances
+        </h3>
+
+        <p id="dashboardAppliances">
+          --
+        </p>
+
+      </div>
+
+
+      <!-- Current Bill -->
+
+      <div class="dashboard-card">
+
+        <h3>
+          💰 Current Bill
+        </h3>
+
+        <p id="dashboardBill">
+          ₹ --
+        </p>
+
+      </div>
+
+
+      <!-- Alerts -->
+
+      <div class="dashboard-card">
+
+        <h3>
+          ⚠ Alerts
+        </h3>
+
+        <p id="dashboardAlerts">
+          --
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <div class="info-box">
+
+      <h3>
+        PowerWise Overview
+      </h3>
+
+      <p>
+        Your dashboard is connected to the
+        PowerWise backend and database.
+      </p>
+
+      <p>
+        Current usage, appliance count,
+        electricity bill and alerts are
+        loaded automatically for the
+        logged-in user.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- =========================================================
+       METER SECTION
+       ========================================================= -->
+
+  <section
+          id="meter"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Meter Management
+      </h2>
+
+      <p class="form-description">
+        Add and manage your electricity meter information.
+      </p>
+
+
+      <form id="meterForm">
+
+        <label for="meterUserId">
+          User ID
+        </label>
+
+        <input
+                type="number"
+                id="meterUserId"
+                placeholder="Enter User ID"
+                required>
+
+
+        <label for="meterNumber">
+          Meter Number
+        </label>
+
+        <input
+                type="text"
+                id="meterNumber"
+                placeholder="Enter meter number"
+                required>
+
+
+        <label for="meterType">
+          Meter Type
+        </label>
+
+        <select
+                id="meterType"
+                required>
+
+          <option value="">
+            Select Meter Type
+          </option>
+
+          <option value="Digital">
+            Digital
+          </option>
+
+          <option value="Analog">
+            Analog
+          </option>
+
+          <option value="Smart">
+            Smart Meter
+          </option>
+
+        </select>
+
+
+        <label for="installationDate">
+          Installation Date
+        </label>
+
+        <input
+                type="date"
+                id="installationDate"
+                required>
+
+
+        <label for="currentReading">
+          Current Reading
+        </label>
+
+        <input
+                type="number"
+                id="currentReading"
+                placeholder="Enter current reading"
+                step="0.01"
+                required>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Add Meter
+
+        </button>
+
+      </form>
+
+    </div>
+
+
+    <div class="form-container">
+
+      <h2>
+        My Meters
+      </h2>
+
+      <button
+              type="button"
+              class="primary-btn"
+              onclick="loadMeters()">
+
+        View My Meters
+
+      </button>
+
+      <div id="meterList"></div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       APPLIANCE SECTION
+       ========================================================= -->
+
+  <section
+          id="appliance"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Appliance Management
+      </h2>
+
+      <p class="form-description">
+        Add appliances and calculate their
+        estimated electricity usage.
+      </p>
+
+
+      <form id="applianceForm">
+
+        <label for="applianceUserId">
+          User ID
+        </label>
+
+        <input
+                type="number"
+                id="applianceUserId"
+                placeholder="Enter User ID"
+                required>
+
+
+        <label for="applianceName">
+          Appliance Name
+        </label>
+
+        <input
+                type="text"
+                id="applianceName"
+                placeholder="Example: AC, Fan, TV"
+                required>
+
+
+        <label for="quantity">
+          Quantity
+        </label>
+
+        <input
+                type="number"
+                id="quantity"
+                min="1"
+                placeholder="Enter quantity"
+                required>
+
+
+        <label for="powerRating">
+          Power Rating (Watts)
+        </label>
+
+        <input
+                type="number"
+                id="powerRating"
+                step="0.01"
+                min="0"
+                placeholder="Example: 1200"
+                required>
+
+
+        <label for="hoursUsedPerDay">
+          Hours Used Per Day
+        </label>
+
+        <input
+                type="number"
+                id="hoursUsedPerDay"
+                step="0.1"
+                min="0"
+                max="24"
+                placeholder="Example: 5"
+                required>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Add Appliance
+
+        </button>
+
+      </form>
+
+    </div>
+
+
+    <div class="form-container">
+
+      <h2>
+        My Appliances
+      </h2>
+
+      <p class="form-description">
+        View appliances added by the user.
+      </p>
+
+      <button
+              type="button"
+              class="primary-btn"
+              onclick="loadAppliances()">
+
+        View My Appliances
+
+      </button>
+
+      <div id="applianceList"></div>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       CONSUMPTION SECTION
+       ========================================================= -->
+
+  <section
+          id="consumption"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Consumption Management
+      </h2>
+
+      <p class="form-description">
+        Enter meter readings to calculate
+        electricity consumption.
+      </p>
+
+
+      <form id="consumptionForm">
+
+        <label for="consumptionType">
+          Consumption Type
+        </label>
+
+        <select
+                id="consumptionType"
+                required>
+
+          <option value="">
+            Select Type
+          </option>
+
+          <option value="Monthly">
+            Monthly
+          </option>
+
+          <option value="Daily">
+            Daily
+          </option>
+
+        </select>
+
+
+        <label for="consumptionCurrentReading">
+          Current Reading
+        </label>
+
+        <input
+                type="number"
+                id="consumptionCurrentReading"
+                step="0.01"
+                required>
+
+
+        <label for="meterId">
+          Meter ID
+        </label>
+
+        <input
+                type="number"
+                id="meterId"
+                required>
+
+
+        <label for="previousReading">
+          Previous Reading
+        </label>
+
+        <input
+                type="number"
+                id="previousReading"
+                step="0.01"
+                required>
+
+
+        <label for="readingDate">
+          Reading Date
+        </label>
+
+        <input
+                type="date"
+                id="readingDate"
+                required>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Add Consumption
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       BILLING SECTION
+       ========================================================= -->
+
+  <section
+          id="billing"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Billing Management
+      </h2>
+
+      <p class="form-description">
+        Add electricity bill information.
+      </p>
+
+
+      <form id="billingForm">
+
+        <label for="billingMeterId">
+          Meter ID
+        </label>
+
+        <input
+                type="number"
+                id="billingMeterId"
+                required>
+
+
+        <label for="unitsConsumed">
+          Units Consumed
+        </label>
+
+        <input
+                type="number"
+                id="unitsConsumed"
+                step="0.01"
+                required>
+
+
+        <label for="ratePerUnit">
+          Rate Per Unit
+        </label>
+
+        <input
+                type="number"
+                id="ratePerUnit"
+                step="0.01"
+                required>
+
+
+        <label for="fixedCharge">
+          Fixed Charge
+        </label>
+
+        <input
+                type="number"
+                id="fixedCharge"
+                step="0.01"
+                required>
+
+
+        <label for="billingMonth">
+          Billing Month
+        </label>
+
+        <input
+                type="month"
+                id="billingMonth"
+                required>
+
+
+        <label for="dueDate">
+          Due Date
+        </label>
+
+        <input
+                type="date"
+                id="dueDate"
+                required>
+
+
+        <label for="paymentStatus">
+          Payment Status
+        </label>
+
+        <select
+                id="paymentStatus"
+                required>
+
+          <option value="">
+            Select Status
+          </option>
+
+          <option value="Paid">
+            Paid
+          </option>
+
+          <option value="Pending">
+            Pending
+          </option>
+
+        </select>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Add Bill
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       ALERTS SECTION
+       ========================================================= -->
+
+  <section
+          id="alerts"
+          class="page-section">
+
+    <div class="form-container">
+
+      <h2>
+        Electricity Alerts
+      </h2>
+
+      <p class="form-description">
+        Add an alert when electricity usage
+        crosses a threshold.
+      </p>
+
+
+      <form id="alertForm">
+
+        <label for="alertType">
+          Alert Type
+        </label>
+
+        <select
+                id="alertType"
+                required>
+
+          <option value="">
+            Select Alert Type
+          </option>
+
+          <option value="High Usage">
+            High Usage
+          </option>
+
+          <option value="Threshold Exceeded">
+            Threshold Exceeded
+          </option>
+
+        </select>
+
+
+        <label for="currentUsage">
+          Current Usage
+        </label>
+
+        <input
+                type="number"
+                id="currentUsage"
+                step="0.01"
+                required>
+
+
+        <label for="alertMessage">
+          Message
+        </label>
+
+        <textarea
+                id="alertMessage"
+                placeholder="Enter alert message"
+                required></textarea>
+
+
+        <label for="alertStatus">
+          Status
+        </label>
+
+        <select
+                id="alertStatus"
+                required>
+
+          <option value="Active">
+            Active
+          </option>
+
+          <option value="Resolved">
+            Resolved
+          </option>
+
+        </select>
+
+
+        <label for="thresholdValue">
+          Threshold Value
+        </label>
+
+        <input
+                type="number"
+                id="thresholdValue"
+                step="0.01"
+                required>
+
+
+        <button
+                type="submit"
+                class="primary-btn">
+
+          Add Alert
+
+        </button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- =========================================================
+       ENERGY SUGGESTIONS SECTION
+       ========================================================= -->
+
+  <section
+          id="suggestions"
+          class="page-section">
+
+    <div class="section-header">
+
+      <h2>
+        ⚡ Personalized Energy Suggestions
+      </h2>
+
+      <p>
+        Get personalized energy-saving suggestions
+        based on your appliance usage.
+      </p>
+
+    </div>
+
+
+    <!-- User ID -->
+
+    <div class="form-container">
+
+      <label for="suggestionUserId">
+        User ID
+      </label>
+
+      <input
+              type="number"
+              id="suggestionUserId"
+              placeholder="Enter User ID"
+              value="1"
+              required>
+
+
+      <button
+              type="button"
+              class="primary-btn"
+              onclick="generateSuggestions()">
+
+        Generate My Suggestions
+
+      </button>
+
+    </div>
+
+
+    <!-- Generated Suggestions -->
+
+    <div
+            id="suggestionList"
+            class="cards">
+
+      <div class="card">
+
+        <h3>
+          💡 Your Personalized Suggestions
+        </h3>
+
+        <p>
+          Enter your User ID and click
+          "Generate My Suggestions".
+        </p>
+
+        <p>
+          PowerWise will analyze your appliances,
+          power rating and daily usage.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+     ========================================================= -->
+
+<footer>
+
+  <p>
+    © 2026 PowerWise Electricity Analyzer
+  </p>
+
+  <p>
+    Smart Energy Management System
+  </p>
+
+</footer>
+
+
+<!-- =========================================================
+     JAVASCRIPT
+     ========================================================= -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

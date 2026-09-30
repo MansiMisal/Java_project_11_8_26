@@ -1,0 +1,523 @@
+/* =========================================================
+   GLOBAL SETTINGS
+   ========================================================= */
+
+/* Remove default browser spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Basic body styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   NAVIGATION BAR
+   ========================================================= */
+
+.navbar {
+    background-color: #0b3d91;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 30px;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* Project logo */
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* Navigation container */
+
+.navbar nav {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+
+/* Navigation buttons */
+
+.navbar nav button {
+    background: transparent;
+    color: white;
+
+    border: none;
+
+    padding: 8px 10px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    border-radius: 5px;
+}
+
+
+/* Navigation button hover effect */
+
+.navbar nav button:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+/* =========================================================
+   PAGE SECTIONS
+   ========================================================= */
+
+/* Hide all sections by default */
+
+.page-section {
+    display: none;
+
+    min-height: 75vh;
+
+    padding: 50px 30px;
+}
+
+
+/* Display currently selected section */
+
+.page-section.active {
+    display: block;
+}
+
+
+/* =========================================================
+   HOME / HERO SECTION
+   ========================================================= */
+
+.hero {
+    text-align: center;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+
+    padding: 60px 20px;
+}
+
+
+/* Main heading */
+
+.hero h1 {
+    font-size: 45px;
+
+    color: #0b3d91;
+
+    margin-bottom: 15px;
+}
+
+
+/* Hero subtitle */
+
+.hero p {
+    font-size: 22px;
+
+    margin-bottom: 15px;
+}
+
+
+/* Hero description */
+
+.hero .hero-text {
+    font-size: 17px;
+
+    color: #666;
+
+    max-width: 650px;
+
+    margin: 0 auto 25px;
+}
+
+
+/* =========================================================
+   BUTTONS
+   ========================================================= */
+
+.primary-btn {
+    background-color: #0b3d91;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    margin-top: 15px;
+}
+
+
+/* Primary button hover */
+
+.primary-btn:hover {
+    background-color: #082d6b;
+}
+
+
+/* Link style button */
+
+.link-btn {
+    border: none;
+
+    background: none;
+
+    color: #0b3d91;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   CARDS
+   ========================================================= */
+
+.cards {
+    max-width: 1100px;
+
+    margin: 30px auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+}
+
+
+/* Individual card */
+
+.card {
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow:
+            0 3px 10px rgba(0, 0, 0, 0.08);
+
+    text-align: center;
+}
+
+
+/* Card heading */
+
+.card h3 {
+    color: #0b3d91;
+
+    margin-bottom: 10px;
+}
+
+
+/* Card paragraph */
+
+.card p {
+    color: #666;
+}
+
+
+/* =========================================================
+   FORM CONTAINER
+   ========================================================= */
+
+.form-container {
+    background-color: white;
+
+    max-width: 550px;
+
+    margin: 20px auto;
+
+    padding: 35px;
+
+    border-radius: 10px;
+
+    box-shadow:
+            0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Form heading */
+
+.form-container h2 {
+    text-align: center;
+
+    color: #0b3d91;
+
+    margin-bottom: 10px;
+}
+
+
+/* Form description */
+
+.form-description {
+    text-align: center;
+
+    color: #777;
+
+    margin-bottom: 25px;
+}
+
+
+/* Form labels */
+
+.form-container label {
+    display: block;
+
+    margin-top: 15px;
+
+    margin-bottom: 5px;
+
+    font-weight: bold;
+}
+
+
+/* Input fields */
+
+.form-container input,
+.form-container select,
+.form-container textarea {
+
+    width: 100%;
+
+    padding: 11px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-size: 15px;
+}
+
+
+/* Textarea */
+
+.form-container textarea {
+    min-height: 90px;
+
+    resize: vertical;
+}
+
+
+/* Focus effect */
+
+.form-container input:focus,
+.form-container select:focus,
+.form-container textarea:focus {
+
+    outline: none;
+
+    border-color: #0b3d91;
+
+    box-shadow:
+            0 0 4px rgba(11, 61, 145, 0.3);
+}
+
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+.section-header {
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+
+.section-header h2 {
+
+    color: #0b3d91;
+
+    font-size: 32px;
+
+    margin-bottom: 8px;
+}
+
+
+.section-header p {
+
+    color: #666;
+}
+
+
+/* =========================================================
+   DASHBOARD
+   ========================================================= */
+
+.dashboard-grid {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 20px;
+}
+
+
+/* Dashboard card */
+
+.dashboard-card {
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow:
+            0 3px 10px rgba(0, 0, 0, 0.08);
+
+    text-align: center;
+}
+
+
+/* Dashboard card heading */
+
+.dashboard-card h3 {
+
+    color: #0b3d91;
+
+    margin-bottom: 15px;
+}
+
+
+/* Dashboard values */
+
+.dashboard-card p {
+
+    font-size: 25px;
+
+    font-weight: bold;
+
+    color: #333;
+}
+
+
+/* =========================================================
+   INFORMATION BOX
+   ========================================================= */
+
+.info-box {
+
+    max-width: 900px;
+
+    margin: 35px auto;
+
+    background-color: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow:
+            0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.info-box h3 {
+
+    color: #0b3d91;
+
+    margin-bottom: 10px;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+footer {
+
+    background-color: #0b3d91;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 30px;
+}
+
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   This makes the website suitable for smaller screens.
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        gap: 15px;
+
+    }
+
+    .navbar nav {
+
+        justify-content: center;
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .hero h1 {
+
+        font-size: 32px;
+
+    }
+
+    .page-section {
+
+        padding: 30px 15px;
+
+    }
+
+    .form-container {
+
+        padding: 20px;
+
+    }
+
+}

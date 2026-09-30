@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    =========================================================
+    SPRING MVC CONFIGURATION
+    =========================================================
+
+    This file tells Spring:
+
+    1. Which package contains Controllers.
+    2. Enable Spring MVC annotations.
+    3. Enable JSON request/response handling.
+-->
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xmlns:mvc="http://www.springframework.org/schema/mvc"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd
+
+       http://www.springframework.org/schema/context
+       https://www.springframework.org/schema/context/spring-context.xsd
+
+       http://www.springframework.org/schema/mvc
+       https://www.springframework.org/schema/mvc/spring-mvc.xsd">
+
+
+    <!--
+        Scan the controller package.
+
+        Spring will automatically find:
+        com.hibernate.controller.UserController
+    -->
+    <context:component-scan
+            base-package="com.hibernate.controller"/>
+
+
+    <!--
+        Enables Spring MVC annotations such as:
+
+        @RestController
+        @RequestMapping
+        @GetMapping
+        @PostMapping
+        @PutMapping
+        @DeleteMapping
+    -->
+    <mvc:annotation-driven/>
+
+
+</beans>

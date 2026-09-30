@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE hibernate-configuration PUBLIC
+        "-//Hibernate/Hibernate Configuration DTD 3.0//EN"
+        "http://hibernate.org/dtd/hibernate-configuration-3.0.dtd">
+
+<hibernate-configuration>
+
+    <session-factory>
+
+        <property name="connection.driver_class">
+            com.mysql.cj.jdbc.Driver
+        </property>
+
+        <property name="connection.url">
+            jdbc:mysql://localhost:3306/powerwise_hibernate
+        </property>
+
+        <property name="connection.username">
+            root
+        </property>
+
+        <property name="connection.password">
+            12345
+        </property>
+
+        <property name="hbm2ddl.auto">
+            update
+        </property>
+
+        <property name="show_sql">
+            true
+        </property>
+
+        <!-- Convert camelCase Java names to snake_case DB columns -->
+        <property name="hibernate.implicit_naming_strategy">
+            org.hibernate.boot.model.naming.ImplicitNamingStrategyJpaCompliantImpl
+        </property>
+
+        <property name="hibernate.physical_naming_strategy">
+            org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+        </property>
+
+    </session-factory>
+
+</hibernate-configuration>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--
+    =========================================================
+    WEB APPLICATION CONFIGURATION
+    =========================================================
+
+    This file configures the DispatcherServlet.
+
+    Browser
+       ↓
+    Tomcat
+       ↓
+    DispatcherServlet
+       ↓
+    Spring Controller
+-->
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="
+         https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+
+    <!--
+        =====================================================
+        SPRING DISPATCHER SERVLET
+        =====================================================
+    -->
+
+    <servlet>
+
+        <!-- Servlet name -->
+        <servlet-name>spring</servlet-name>
+
+        <!-- Spring MVC DispatcherServlet -->
+        <servlet-class>
+            org.springframework.web.servlet.DispatcherServlet
+        </servlet-class>
+
+        <!--
+            Tell Spring where our configuration file is.
+        -->
+        <init-param>
+
+            <param-name>contextConfigLocation</param-name>
+
+            <param-value>
+                classpath:spring-servlet.xml
+            </param-value>
+
+        </init-param>
+
+        <!-- Load Spring when application starts -->
+        <load-on-startup>1</load-on-startup>
+
+    </servlet>
+
+
+    <!--
+        =====================================================
+        MAP ALL REQUESTS TO SPRING
+        =====================================================
+
+        Example:
+
+        /api/users
+        /api/users/1
+    -->
+
+    <servlet-mapping>
+
+        <servlet-name>spring</servlet-name>
+
+        <url-pattern>/</url-pattern>
+
+    </servlet-mapping>
+
+
+</web-app>
